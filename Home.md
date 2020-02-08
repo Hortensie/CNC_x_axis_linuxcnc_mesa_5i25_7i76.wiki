@@ -1,9 +1,5 @@
 Welcome to the CNC_x_axis_linuxcnc_mesa_5i25_7i76 wiki!
 
-
-
-<li>MPG pendant 6-axis with emergency stop - <a href="https://www.banggood.com/Machifit-6-Axis-CNC-MPG-Pendant-Handwheel-with-Emergency-Stop-Switch-Manual-Pulse-Generator-for-CNC-Machine-p-1556845.html?rmmds=myorder&cur_warehouse=CN"> Link to store</a></li> 
-
 <h3><b>My setup</b></h3>
 <h4>Hardware:</h4>
 <li>Mesa 5i25 & Mesa 7i76 Plug and Go Kit - 
