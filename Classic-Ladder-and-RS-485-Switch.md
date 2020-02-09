@@ -12,3 +12,6 @@
 
 `Bus 002 Device 004: ID 1a86:7523 QinHeng Electronics HL-340 USB-Serial adapter`
 
+<h5>Then you can check details if it is conneted to USB0:</h4>
+
+`udevadm info -a -p  $(udevadm info -q path -n /dev/ttyUSB0)`
