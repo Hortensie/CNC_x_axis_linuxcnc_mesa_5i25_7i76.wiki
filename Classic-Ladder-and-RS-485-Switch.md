@@ -3,3 +3,12 @@
 <li>USB To RS485 Converter Module - 
 <a href="https://banggood.app.link/KWcybRi3V3">Link to store</a></li>
 <li>8 Channel DC 12V RS485 Relay Module Modbus RTU 485 Remote Control Switch - <a href="https://banggood.app.link/3IutgMm3V3"> Link to store</a></li> 
+
+<h4>How to check if usb converter is recognized on debian:</h4>
+
+`lsusb`
+
+<h5>Sample console output:</h4>
+
+`Bus 002 Device 004: ID 1a86:7523 QinHeng Electronics HL-340 USB-Serial adapter`
+
