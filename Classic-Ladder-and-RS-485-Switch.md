@@ -15,3 +15,9 @@
 <h5>Then you can check details if it is conneted to USB0:</h4>
 
 `udevadm info -a -p  $(udevadm info -q path -n /dev/ttyUSB0)`
+
+<h5>Lastly if you just plugged in USB device you can find path by using below command:</h4>
+
+`sudo dmesg | awk '/tty/ && /USB/ {print "/dev/"$10}'|tail -1`
+
+
