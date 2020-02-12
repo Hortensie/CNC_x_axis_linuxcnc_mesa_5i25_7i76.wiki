@@ -24,7 +24,7 @@
 
 ` sudo chmod 777 /dev/ttyUSB0`
 
-<h5>Classic Ladder - Modbus communication setup:</h4>
+<h5>Classic Ladder - Modbus communication setup, just example - works in my case. You might change speed or other params - depends on end device:</h4>
 <a href="http://i.imgur.com/9QoGkrd.png">
   <img src="http://imgur.com/9QoGkrdl.png" />
 </a>
