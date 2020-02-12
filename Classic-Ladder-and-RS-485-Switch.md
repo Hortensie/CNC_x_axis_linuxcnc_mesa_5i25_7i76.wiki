@@ -24,7 +24,15 @@
 
 ` sudo chmod 777 /dev/ttyUSB0`
 
-<h5>Classic Ladder - Modbus communication setup, just example - works in my case. You might change speed or other params - depends on end device:</h4>
+<h5>Modbus communication setup, just example - works in my case. You might change speed or other params - depends on end device:</h5>
 <a href="http://i.imgur.com/9QoGkrd.png">
   <img src="http://imgur.com/9QoGkrdl.png" />
 </a>
+<h5>All other parameters are defined in .clp file </h5>
+`MODBUS_MASTER_SERIAL_PORT=/dev/ttyUSB0
+MODBUS_MASTER_SERIAL_SPEED=115200
+MODBUS_MASTER_SERIAL_DATABITS=8
+MODBUS_MASTER_SERIAL_STOPBITS=1
+MODBUS_MASTER_SERIAL_PARITY=0
+MODBUS_ELEMENT_OFFSET=0
+MODBUS_MASTER_SERIAL_USE_RTS_TO_SEND=0`
