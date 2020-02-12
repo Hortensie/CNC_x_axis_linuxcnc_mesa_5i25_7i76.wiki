@@ -43,3 +43,8 @@
 `MODBUS_ELEMENT_OFFSET=0`
 
 `MODBUS_MASTER_SERIAL_USE_RTS_TO_SEND=0`
+
+<h5>Sample ladder to test connection to first channel. After 5 seconds we turn it on (%W0=256). After another 5 seconds we turn it off (%W0=512)</h5>
+<a href="http://i.imgur.com/tzfDRGh.png">
+  <img src="http://imgur.com/tzfDRGhl.png" />
+</a>
