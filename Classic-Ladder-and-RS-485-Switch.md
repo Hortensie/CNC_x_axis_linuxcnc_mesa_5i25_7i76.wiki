@@ -28,7 +28,8 @@
 <a href="http://i.imgur.com/9QoGkrd.png">
   <img src="http://imgur.com/9QoGkrdl.png" />
 </a>
-<h5>All other parameters are defined in eg custom.clp file </h5>
+<h5>All other parameters are defined in eg custom.clp file, example </h5>
+
 `MODBUS_MASTER_SERIAL_PORT=/dev/ttyUSB0`
 
 `MODBUS_MASTER_SERIAL_SPEED=115200`
