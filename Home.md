@@ -11,6 +11,9 @@ Welcome to the CNC_x_axis_linuxcnc_mesa_5i25_7i76 wiki!
 <li>12V Power Supply</li>
 
 
+<a href="https://ibb.co/gT7Cg9L"><img src="https://i.ibb.co/Xs4TJLr/CNC-config-map.jpg" alt="CNC-config-map" border="0" /></a>
+
+
 <h4>Software:</h4>
 <li>Debian 9 </li>
 <li>Linux CNC software </li>
