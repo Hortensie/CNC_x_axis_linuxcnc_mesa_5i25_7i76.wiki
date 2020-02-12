@@ -12,13 +12,17 @@
 
 `Bus 002 Device 004: ID 1a86:7523 QinHeng Electronics HL-340 USB-Serial adapter`
 
-<h5>Lastly if you just plugged in USB device you can find path by using below command:</h4>
+<h5>if you just plugged in USB device you can find path by using below command:</h4>
 
 `sudo dmesg | awk '/tty/ && /USB/ {print "/dev/"$10}'|tail -1`
 
 <h5>Then you can check details if it is conneted to USB0:</h4>
 
 `udevadm info -a -p  $(udevadm info -q path -n /dev/ttyUSB0)`
+
+<h5>Lastly in my case i was still facing communication problems and I needed to change permissions to my port:</h4>
+
+` sudo chmod 777 /dev/ttyUSB0`
 
 <h5>Classic Ladder - Modbus communication setup:</h4>
 <a href="http://i.imgur.com/9QoGkrd.png">
