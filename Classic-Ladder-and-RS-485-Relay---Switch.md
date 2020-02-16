@@ -51,7 +51,7 @@
   <img src="http://imgur.com/Jlc958dl.png" />
 </a>
 
-<h5>Sample ladder to test connection to first relay channel. After 5 seconds we turn it on (%W0=256). After another 5 seconds we turn it off (%W0=512)</h5>
+<h5>Sample ladder to test connection to first relay channel (1st Element). After 5 seconds we turn it on (%W0=256). After another 5 seconds we turn it off (%W0=512)</h5>
 <a href="http://i.imgur.com/tzfDRGh.png">
   <img src="http://imgur.com/tzfDRGhl.png" />
 </a>
