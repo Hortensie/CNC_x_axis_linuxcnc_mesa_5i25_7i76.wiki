@@ -46,7 +46,7 @@
 
 `MODBUS_MASTER_SERIAL_USE_RTS_TO_SEND=0`
 
-<h5>Modbus I/O register setup</h5>
+<h5>Modbus I/O register setup, in below case relay is set with slave id =2 </h5>
 <a href="http://i.imgur.com/Jlc958d.png">
   <img src="http://imgur.com/Jlc958dl.png" />
 </a>
