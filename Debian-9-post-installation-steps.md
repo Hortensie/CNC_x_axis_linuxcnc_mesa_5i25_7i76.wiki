@@ -16,13 +16,13 @@
 
 `cat/proc/$$/status/`
 
-<h4> 1. How to check if mesa 5i25 is recognized, how to install mesaflash </h4>
+<h4> 2. How to check if mesa 5i25 is recognized, how to install mesaflash </h4>
 `lspci | grep 5125`
 `sudo apt-get update`
 `sudo apt-get install mesaflash`
 `sudo make install`
 
-<h4> 1. How to check re-check if debian got real time kernel</h4>
+<h4> 3. How to check re-check if debian got real time kernel</h4>
 
 `Open the Synaptic Package Manager`
 
