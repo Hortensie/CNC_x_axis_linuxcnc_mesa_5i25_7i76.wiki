@@ -1,0 +1,1 @@
+<h5> Sample script that connects to linuxcnc and move to (x,y,z) coordinations </h5>
