@@ -11,3 +11,7 @@
 `sudo update-grub`
 
 `sudo reboot`
+
+<h5> after reboot you can re-check allowed list
+
+`cat/proc/$$/status/`
