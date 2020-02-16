@@ -23,8 +23,13 @@
 `sudo make install`
 
 <h4> 1. How to check re-check if debian got real time kernel</h4>
+
 `Open the Synaptic Package Manager`
+
 `search for linux-image and install linux-image-4.9.0.6-rt (Version depends when you check this guide)`
+
 `reboot the pc`
+
 `in a terminal type uname -a it should report back PREEMT RT`
+
 `Linux d9-uspace 4.9.0-6-rt-amd64 #1 SMP PREEMPT RT Debian 4.9.82-1+deb9u3 (2018-03-02) x86_64 GNU/Linux`
